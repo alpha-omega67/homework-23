@@ -1,0 +1,25 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.active {
+  background-color: green;
+  color: white;
+}
+.highlight {
+  background-color: orange;
+  color: black;
+}
+.primary-btn {
+  background-color: blue;
+  color: white;
+  padding: 15px;
+  border: none;
+  border-radius: 8px;
+}
+.card {
+  padding: 20px;
+  border: 1px solid gray;
+  margin: 15px;
+}
