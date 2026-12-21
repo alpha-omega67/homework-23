@@ -19,3 +19,22 @@ items.forEach((item) => {
     item.remove();
   }
 });
+
+// Задание 3
+
+const container = document.querySelector(".container");
+const card = document.createElement("div");
+card.classList.add("card");
+
+const h2 = document.createElement("h2");
+h2.textContent = "Frontend-разработка";
+
+const p = document.createElement("p");
+p.textContent = "Изучаем современные технологии";
+
+const button = document.createElement("button");
+button.textContent = "Подробнее";
+button.classList.add("primary-btn");
+
+card.append(h2, p, button);
+container.append(card);
